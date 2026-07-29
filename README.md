@@ -2,6 +2,8 @@
 
 A modern business consultancy website built with React, Vite, and TypeScript.
 
+**Live Site:** https://frontend-rouge-kappa-52.vercel.app
+
 ## Features
 
 - **Responsive Design** - Optimized for all device sizes
